@@ -39,9 +39,9 @@ for key, value in sort.items():
 ```
 
 ## Sample Output
-
-![image](https://github.com/user-attachments/assets/a550855e-67ac-49f1-b4ae-9416d11fd693)
+<img width="1190" height="110" alt="image" src="https://github.com/user-attachments/assets/83f80e53-1b80-4d55-8a2d-7c7912d3534a" />
 
 ## Result
+Thus, the program has been successfully executed.
 
-Thus the program executed successfully.
+
